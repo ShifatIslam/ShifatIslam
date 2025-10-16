@@ -27,10 +27,10 @@ I’m a Research Engineer specializing in **NLP** and **Computer Vision**, devel
 
 ## 📂 Key Projects  
 
-<p>
+<!-- <p>
   <b>🩺 MedBVQA — Bengali Medical Visual QA System</b><br>
   A clinically validated, multilingual <b>medical visual question answering (VQA)</b> platform enhancing accessibility and trust in healthcare information.
-</p>
+</p> -->
 
 <p>
   <b>🤖 Bangla Medical GPT — Adolescent Health Chatbot</b><br>
